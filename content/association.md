@@ -30,9 +30,7 @@ If you share our goals and would like to contribute, you can become a member of 
 Membership gives you voting rights and enables you to participate in the discussions and technical work of the Association.
 It is encouraged to join at least one of the MA projects as a guest before becoming a member.  
 
-If you are interested, simply contact the [Modelica board](mailto:board@modelica.org) and explain your motivation.
-The [individual application form](https://docs.google.com/forms/d/1AKymk2UfwDSJR4fuYXAyGJuvPw7YLiBFF76jqLSjzWM/edit) provides useful guidance. 
-To apply for membership as an organization please use the [organizational application form](https://docs.google.com/forms/d/e/1FAIpQLSfUpCe1fqVgcuib5WpfZh_tuDGoLcLdk0BjRqeMAFi3XtDZug/viewform).
+Please choose the [individual application form](https://docs.google.com/forms/d/1AKymk2UfwDSJR4fuYXAyGJuvPw7YLiBFF76jqLSjzWM/edit) or [organizational application form](https://docs.google.com/forms/d/e/1FAIpQLSfUpCe1fqVgcuib5WpfZh_tuDGoLcLdk0BjRqeMAFi3XtDZug/viewform).
 
 ## Modelica Association Projects
 
@@ -44,7 +42,7 @@ To apply for membership as an organization please use the [organizational applic
         </div>
         <div class="col-lg-4 col-md-6 mt-1 mb-4">
             <p>A project to develop, standardize, and promote Modelica, a language to model and simulate multi-domain cyber physical systems in a convenient way.</p>
-            <p><a href="/language/" class="mt-5">Modelica Language<i class="fa-solid fa-arrow-right ms-2"></i></a></p>
+            <p><a href="/projects/language/" class="mt-5">Modelica Language<i class="fa-solid fa-arrow-right ms-2"></i></a></p>
         </div>
     </div>
 
@@ -105,10 +103,9 @@ To apply for membership as an organization please use the [organizational applic
 * [Modelica Association Bylaws](https://github.com/modelica/MA-Bylaws/blob/master/MA-Bylaws.md)
 * [Minutes of the establishing meeting](/association/Modelica-stat-meeting-2000-0205.pdf)
 
-Individuals interested in joining the Modelica Association must have contributed to an MA project or to other parts of the Modelica Association.
-A contribution is typically demonstrated by participation in **at least two projects or Assembly meetings** during the previous twelve-month period (§3 of the [bylaws](https://github.com/modelica/MA-Bylaws/releases)).
+The Modelica Association Board decides if an individual or an organization is accepted as a member. 
 There is no such prerequisite for organizational membership applications.
-Individuals and organizations may apply to become a member. If you are interested, simply contact the [Modelica board](mailto:board@modelica.org) and explain your motivation.
+
 Currently, the fee for individuals is 20 Euro/year and for organizations according to the number of employees: 
 * ≤ 5: 750 Euro/year
 * ≤ 50: 1500 Euro/year
@@ -148,8 +145,9 @@ The following licenses are used by the Modelica Association for material provide
 | --- | --- | --- | --- |
 | Marketing | Hubertus Tummescheit | [Model Based Innovation LLC, USA](https://modelbased.cloud) | [hubertus.tummescheit@modelbased.cloud](mailto:hubertus.tummescheit@modelbased.cloud) |
 | Quality and Processes | [Francesco Casella](http://home.deib.polimi.it/casella/) | [Politecnico di Milano, Italy](https://www.polimi.it/) | [francesco.casella@polimi.it](mailto:francesco.casella@polimi.it) |
-| Technology | [Martin Otter](https://martinotter.github.io/) | [DLR, Germany](https://www.dlr.de/en/fk) | [martin.otter@dlr.de](mailto:Martin.Otter@dlr.de) |
+| Technology | [Clément Coïc](https://www.linkedin.com/in/clementcoic/) |||
 | Project leader "Modelica Language"  | Hans Olsson | [Dassault Systèmes, Sweden](http://www.3ds.com/products-services/catia/products/dymola) | [hans.olsson@3ds.com](mailto:Hans.OLSSON@3ds.com) |
+| Deputy Project leader "Modelica Language"  | Henrik Tidefelt | [Wolfram Mathcore, Sweden](https://www.wolframmathcore.com/) | |
 | Project leader "Modelica Libraries" | [Francesco Casella](http://home.deib.polimi.it/casella/) | [Politecnico di Milano, Italy](https://www.polimi.it/) | [francesco.casella@polimi.it](mailto:francesco.casella@polimi.it) |
 | Deputy Project leader "Modelica Libraries" | [Anton Haumer](https://www.oth-regensburg.de/personen/detailansicht/anton-haumer) | [OTH Regensburg, Germany](https://www.oth-regensburg.de/) | [anton.haumer@oth-regensburg.de](mailto:anton.haumer@oth-regensburg.de) |
 | Project leader "FMI" | Christian Bertsch | [Bosch, Germany](https://www.bosch.com) | [christian.bertsch@de.bosch.com](mailto:christian.bertsch@de.bosch.com) |
@@ -160,6 +158,7 @@ The following licenses are used by the Modelica Association for material provide
 | Deputy Project leader "DCP" | Klaus Schuch | [AVL, Austria](https://www.avl.com/) | [klaus.schuch@avl.com](mailto:klaus.schuch@avl.com) |
 | Project leader "eFMI" | Christoff Bürger | [Dassault Systèmes, Sweden](http://www.3ds.com/products-services/catia/products/dymola) | [christoff.buerger@3ds.com](mailto:christoff.buerger@3ds.com) |
 | Deputy Project leader "eFMI" | Daeoh Kang | [iVH, Korea](https://www.ivh.co.kr/) | [bigfive@ivh.co.kr](mailto:bigfive@ivh.co.kr) |
+| Project leader "COORD" | Hubertus Tummescheit | [Model Based Innovation LLC, USA](https://modelbased.cloud) | [hubertus.tummescheit@modelbased.cloud](mailto:hubertus.tummescheit@modelbased.cloud) |
 
 ## Members of the Modelica Association with Specific Duties
 
@@ -189,7 +188,6 @@ The following organizations are members of the Modelica Association:
 | Organization                                                                                        | Headquarter                          | Contact                        |
 |-----------------------------------------------------------------------------------------------------|--------------------------------------|--------------------------------|
 | [ADC Automotive Data of China (Tianjing)](http://www.catarc.info/)                                  | Tianjin, China                       |                                |
-| [Altair](http://www.altair.com)                                                                     | Troy, MI, USA                        |                                |
 | [Ansys, Inc](http://ansys.com/)                                                                     | Canonsburg, PA, USA                  |                                |
 | [Austrian Institute of Technology](http://www.ait.ac.at/)                                           | Vienna, Austria                      |                                |
 | [Beckhoff Automation](https://www.beckhoff.com)                                                     | Verl, Germany                        | modelica@beckhoff.com          |
@@ -203,15 +201,18 @@ The following organizations are members of the Modelica Association:
 | [Institut für Thermodynamik, Universität Braunschweig](http://www.ift-bs.de/)                       | Braunschweig, Germany                | [ift@tu-bs.de](mailto:ift@tu-bs.de)                   |
 | [Institute of Engineering Thermodynamics, Hamburg University of Technology](https://www.tuhh.de/technische-thermodynamik/en/institute) | Hamburg, Germany                     | [arne.speerforck@tuhh.de](mailto:arne.speerforck@tuhh.de) |
 | [Institute of Vehicle Engineering (iVH)](http://www.ivh.co.kr)                                      | Seoul, Korea                         |                                |
-| [Keysight Technologies Deutschland](https://www.keysight.com/us/en/home.html)                       | Böblingen, Germany                     |                                |
+| [Keysight Technologies Deutschland](https://www.keysight.com/us/en/home.html)                       | Böblingen, Germany                   |                                |
+| [Lamerton Simulation](https://www.lamertonsimulation.com/)                                    | St. Austell, United Kingdom | [info@lamertonsimulation.com](mailto:info@lamertonsimulation.com)|
 | [Liebherr Aerospace Toulouse](https://www.liebherr.com/en-fr/group/location/toulouse-profile-3752241)| Toulouse, France                     |                                |
 | [LTX Simulation](http://ltx.de)                                                                     | Munich, Germany                      | [info@ltx.de](mailto:info@ltx.de)                     |
 | [Maplesoft](http://www.maplesoft.com/)                                                              | Waterloo, ON, Canada                 | [modelica@maplesoft.com](mailto:modelica@maplesoft.com) |
-| [Mitsubishi Electric Research Laboratories (MERL)](https://www.merl.com/)                            | Cambridge, MA, USA                   | [bortoff@merl.com](mailto:bortoff@merl.com)           |
+| [Mitsubishi Electric Research Laboratories (MERL)](https://www.merl.com/)                            | Cambridge, MA, USA                  | [bortoff@merl.com](mailto:bortoff@merl.com)           |
 | [Modelon AB](http://www.modelon.com)                                                                | Lund, Sweden                         | [info@modelon.com](mailto:info@modelon.com)           |
+| [Open Source Modelica Consortium](https://www.openmodelica.org)                                     |                                      | [OpenModelica@ida.liu.se](mailto:OpenModelica@ida.liu.se)|
 | [orthogonal supersystems](https://plus.orthogonal.dev/)                                             | Munich, Germany                      |                                |
 | [Robert Bosch](https://www.bosch.com/company/)                                                      | Stuttgart, Germany                   |                                |
 | [Shanghai Formal-Tech Information Technology](http://www.formal-tech.com/)                          | Shanghai, China                      | yang.yang@formal-tech.com      |
+| [Shanghai YISU Information Technologies](https://www.yisuworld.com/)                                | Shanghai, China                      |                                |
 | [Siemens Digital Industry Software](http://www.siemens.com/plm)                                     | Lyon, France                         |                                |
 | [Suzhou Tongyuan Software & Control Technology](http://en.tongyuan.cc/)                             | Suzhou, China                        | [zhoufl@tongyuan.cc](mailto:zhoufl@tongyuan.cc)       |
 | [Virtual Vehicle Research](https://www.v2c2.at/)                                                    | Graz, Austria                        | [info@v2c2.at](mailto:info@v2c2.at)                   |
@@ -223,11 +224,9 @@ The following organizations are members of the Modelica Association:
 
 ## Individual Members of the Modelica Association
 
-Currently the Modelica Association has 132 individual members.
+Currently the Modelica Association has 131 individual members.
 
 The following members have given the consent to appear publicly.
-
-If you want to contact a member via email, please ask [backoffice@modelica.org](mailto:backoffice@modelica.org).
 
 | Name                | Affiliation Webpage                                                                 | MAP      |
 |---------------------|-------------------------------------------------------------------------------------|----------|
@@ -241,7 +240,7 @@ If you want to contact a member via email, please ask [backoffice@modelica.org](
 | Bertsch, Christian  | [Robert Bosch GmbH](http://www.bosch.com/)                                         |          |
 | Beuter, Volker      | [VI-Grade GmbH](http://www.vi-grade.com)                                            |          |
 | Beutlich, Thomas    |                                                                                     | LANG, LIB |
-| [Blochwitz, Torsten](http://www.SimulationX.com)                      | [ESI ITI GmbH](http://www.esi-group.com)                                            | LANG     |
+| [Blochwitz, Torsten](http://www.SimulationX.com)                      | [Keysight Technologies Deutschland](https://www.keysight.com/us/en/home.html)                                            | LANG     |
 | Bödrich, Thomas     |                                                                                     | LIB      |
 | Bolognese, Michele      | [Fondazione Bruno Kessler](https://energy.fbk.eu/)                              | LIB      |
 | Bouskela, Daniel    |                                                                                     |          |
@@ -250,7 +249,7 @@ If you want to contact a member via email, please ask [backoffice@modelica.org](
 | Brück, Dag          | [Dassault Systèmes AB](http://www.3ds.com/dymola)                                   | LANG, LIB |
 | Bürger, Christoff   | [Dassault Systèmes AB](https://www.3ds.com/)                                       | LANG, LIB |
 | [Casella, Francesco](https://www.deib.polimi.it/ita/personale/dettagli/129954) | [Politecnico di Milano](http://www.polimi.it)                                      | LANG, LIB |
-| Chen, Zhipeng       | [Tongyuan](https://en.tongyuan.cc/)                                                  |          |
+| Chen, Zhipeng       | [Tongyuan](https://en.tongyuan.cc/)                                                  |   LANG       |
 | Clauß, Christoph    |                                                                                     | LANG, LIB |
 | [Coïc, Clement](https://www.linkedin.com/in/clementcoic) |                                                |           |
 | Dempsey, Mike       | [Claytex Service Limited](http://www.claytex.com/)                                 | LANG     |
@@ -286,7 +285,7 @@ If you want to contact a member via email, please ask [backoffice@modelica.org](
 | [Kral, Christian](https://christiankral.net/)                      | [Mechatroniker für Elektromaschinenbau und Automatisierung](https://christiankral.net/)| LANG, LIB |
 | Krammer, Martin     | [Knorr-Bremse](http://www.knorr-bremse.com)                                         |          |
 | [Kulhánek, Tomáš](https://tomaskulhanek.github.io/)   | [VITO](https://vito.be/en)                                   | LIB |
-| Kurzbach, Gerd      | [ESI ITI GmbH](https://www.simulationx.com/)                                        | LANG     |
+| Kurzbach, Gerd      | [Keysight Technologies Deutschland](https://www.keysight.com/us/en/home.html)                                  | LANG     |
 | Lambert, Quentin    |                                                                                     | LANG     |
 | Landgren, Ben       | [PerformanSea](https://performansea.com/)                                           | LANG     |
 | Link, Kilian        |                                                                                     | LANG     |
@@ -305,6 +304,7 @@ If you want to contact a member via email, please ask [backoffice@modelica.org](
 | Prölss, Katrin      |                                                                                     | LANG     |
 | [Puente Varela, Basilio](https://modelica-spain.org/index.php/author/basilio/)                      | [Techno Pro Hispania S.L.](http://www.tphispania.com/)                           |          |
 | Remond, Xavier      | [Dassault Systèmes SA](http://www.3ds.com/)                                         |          |
+| [Schmidt, Herbert](https://www.hochschule-bochum.de/en/cvh/physics-and-materials/)| [Hochschule Bochum](https://www.hochschule-bochum.de/en/cvh/overview/)   | LIB        |
 | Schuch, Klaus       |                                                                                     |          |
 | Seidel, Stephan     |                                                                                     |          |
 | Selvan, Nithish     | [Modelon AB](https://modelon.com/)                                                  | LIB        |
@@ -331,9 +331,6 @@ If you want to contact a member via email, please ask [backoffice@modelica.org](
 
 *If you want to contact a member via email, please ask [backoffice@modelica.org](mailto:backoffice@modelica.org).*
 
-## Map of Modelica Association members
-
-Have a look at the [map of Modelica Association members](https://github.com/modelica/ModelicaStandardLibrary/blob/master/Modelica/Resources/Documentation/MA.geojson) (created using the [map rendering service of GitHub](https://github.com/blog/1528-there-s-a-map-for-that)).
 
 ## History of the Modelica Association
 

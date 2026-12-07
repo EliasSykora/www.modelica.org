@@ -1,4 +1,4 @@
- ---
+---
 title: Modelica & FMI Conference 2027
 ---
 
@@ -51,6 +51,8 @@ In addition to paper presentations, the conference features several Modelica tut
 
 ## Call for Papers
 
+The [offical call for papers](CallForPapers-Modelica&FMIPrague.pdf) is released!
+
 You are encouraged to submit a full paper of at least 4 pages, with a maximum of 10 pages, on the following topics:
 
 - Multi-engineering modeling and simulation with free or commercial Modelica libraries 
@@ -60,6 +62,8 @@ You are encouraged to submit a full paper of at least 4 pages, with a maximum of
 - Applications and new tool developments for the FMI for embedded Systems (eFMI) standard 
 - System Simulation as an integrative part of Model-based Systems Engineering (MBSE) 
 - Machine Learning and AI in system simulation 
+- FMI empowered workflows 
+- Novel tools with FMI and SSP support
 - Automotive applications
 - Applications in thermodynamic, energy systems  and building physics
 - Mechatronics and robotics applications
@@ -85,6 +89,10 @@ Each paper will be individually referenced by a DOI. For selected papers we aim 
 
 The 17th International Modelica & FMI Conference will recognize the authors of the best paper for their outstanding academic quality and relevance to the conference. All accepted papers are automatically considered for this honorary award.
 
+### Library Award
+
+New Modelica libraries that are freely available and open-source can apply for the library award. We will honor the two best libraries with an on official award and prize money.
+
 ## Call for Industrial User Presentations
 
 You are encouraged to submit an  **extended abstract**  of 1-2 pages, related to one of the existing or possibly new [Modelica Association Projects](https://modelica.org/community/projects/):
@@ -102,9 +110,28 @@ Please note that purely tool-related presentations are not permitted for these a
 
 ## Call for Tutorials
 
-At the Modelica Conference, several tutorials will be held in parallel. Each tutorial will a bit under 3 hours and will include a "hands-on experience" session (participants are expected to bring their own laptops; the presenter will provide the necessary tools).
+At the Modelica Conference, several tutorials will be held in parallel. Each tutorial will be a bit under 3 hours and will include a "hands-on experience" session (participants are expected to bring their own laptops; the presenter will provide the necessary tools).
 
-Please note that tutorials must involve hands-on activities and cannot be limited to commercial presentations or demonstrations. For product presentations, please refer to the Vendor Presentations which will be announced at a later date as a part of Call for Sponsors. The acceptance of tutorials will be based on the relevance to Modelica/FMI content and the timing of the application.
+Please note that tutorials must involve hands-on activities and cannot be limited to commercial presentations or demonstrations. For product presentations, please refer to the Vendor Presentations which are a part of [Call for Sponsors](callforsponsors). The acceptance of tutorials will be based on the relevance to Modelica/FMI content and the timing of the application.
+
+## Sponsors & Call for Sponsors
+### Silver
+
+{{<rawhtml>}}
+<div class="row row-cols-2 row-cols-md-4 g-4">
+   <div class="col">
+    <a href="https://www.wolfram.com/index.en.html?source=footer" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/WolframResearch.svg" alt="Wolfram Research"/>
+      </div>
+    </a>
+  </div>
+ </div>
+{{</rawhtml>}}
+
+### Call for Sponsors
+
+The Modelica Association and the local organizers [invite you to support the 17th International Modelica & FMI Conference](callforsponsors). This event is the premier meeting for the cyber-physical systems modeling community, attracting over 400 experts from industry and academia. Your early commitment is valuable during the preparations — sponsor visibility begins as soon as your partnership is confirmed.
 
 ## Scope of the Conference
 

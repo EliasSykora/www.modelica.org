@@ -9,11 +9,11 @@ Everyone is welcome to contribute a post to the Modelica newsletter, however the
 The scope of the newsletter includes all topics covered by the [Modelica Association](https://www.modelica.org) (Modelica language, libraries, FMI, SSP, DCP), related tools, and news in education (courses, books and related materials).
 If you have an item of interest that you would like to share with the Modelica community, for example:
 
-- a brief note on a Modelica related project,
-- information about Modelica libraries, tools or services (technical details only, no marketing or advertising content), or
-- upcoming Modelica related events.
+- a brief note on a Modelica and FMI related project,
+- information about Modelica and FMI related libraries, tools or services (technical details only, no marketing or advertising content), or
+- upcoming Modelica and FMI related events.
 
-Please consider submitting a brief write-up about it to the Modelica Newsletter.
+Please consider submitting a brief write-up about it to the Modelica Newsletter. If you want to get reminded ahead of the forthcoming issue, [register as a contributor](https://modelica.us12.list-manage.com/subscribe?u=0be901f875b69817eddd7e71b&id=0cb2cf5b72).
 
 Submission guidelines are as follows (exceptions are possible in justified cases):
 
@@ -50,7 +50,8 @@ It is the submitters responsibility to resize the image to meet these guidelines
 The submission is done by creating a pull request to the [Modelica website repository](https://github.com/modelica/www.modelica.org/).
 
 0. Create a GitHub account, log in.
-1. Navigate to the upcoming newsletter `_index.md`, e.g. https://github.com/modelica/www.modelica.org/blob/main/content/newsletter/2026-01/_index.md.
+1. Look up which issue is currently collecting contributions — it is named at the top of the [Newsletter page](/newsletter/) — and navigate to that issue's `_index.md` in the repository, i.e. `content/newsletter/<issue>/_index.md`.
+   * Please check this every time. Contributions pasted into an already published issue are not picked up, and the issue that is open for contributions is not always the most recent folder in the repository.
 2. Click on the pen icon to edit the file.
 3. Find the section that matches your contribution (see [Newsletter sections](#newsletter-sections) below) and paste your post **directly above the `<!-- END ... -->` comment** that closes that section. Do not insert your post anywhere else in the file — this convention is important for keeping pull requests conflict-free (see note below).
 4. Commit your changes.
@@ -68,11 +69,16 @@ Please note that all your contributions are public from the beginning for anyone
 
 [Subscribe to the Newsletter Contributors mailing list](http://eepurl.com/dpvIVP), so we would let you know, when the next newsletter is being prepared.
 
+### Schedule for 2027
+
+Three issues are planned for 2027. The deadlines for contributions are **Friday, February 26** (spring issue), **Friday, June 25** (summer issue) and **Friday, October 29** (fall issue). Each issue is published in the week following its deadline. A call for contributions is sent about two weeks ahead of each deadline.
+
 ### Newsletter sections
 
 The `_index.md` file is pre-structured with the following sections. Paste your post in the matching one:
 
-- **Modelica Association** — news from the Modelica Association and its projects (FMI, SSP, DCP, eFMI, …)
+- **Modelica Association** — news from the Modelica Association and its projects (SSP, DCP, eFMI, …)
+- **FMI Project news** — news from the FMI Project (FMI standard, layered standards, tools, events), one post per topic
 - **Conferences and user meetings** — upcoming or recent events, workshops, and conferences
 - **Vendor news** — new versions of Modelica tools and commercial products
 - **News from libraries** — new or updated open-source Modelica libraries

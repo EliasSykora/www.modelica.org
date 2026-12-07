@@ -14,10 +14,9 @@ We announce the **Asian Modelica & FMI Conference 2026**.
 It will take place at the high-tech city of **Hangzhou, China from September 21-22, 2026** also famous of its stunning west lake scenery.
 It is organized by the [Beihang University (at Hangzhou campus)](https://zfaien.buaa.edu.cn/About_Us/Overview.htm) and [Nanjing Yuansi SimTek Co., Ltd.](https://en.simtek.cc/) in cooperation with the [Modelica Association](/association/).
 This is the first visit of the conference series in China.
-<!--
-![Hangzhou West Lake](images/Westlake.png)
--->
-{{< toc >}}
+
+![Conference venue](images/RC.jpg)
+
 
 
 ## About the Conference
@@ -37,14 +36,171 @@ In addition to paper presentations, the conference features several Modelica tut
 |   |   |
 |---|---|
 |December 12, 2025 |Call for papers |
-|May 15, 2026 |Deadline for scientific paper submissions (extended)|
-|June 30, 2026 | Notification of acceptance for scientific papers and presentations |
+|May 31, 2026 |Deadline for scientific paper submissions (extended)|
+|~~June 30~~ **July 15,** 2026 | Notification of acceptance for scientific papers |
 |June 30, 2026 | Deadline for submission of industrial user presentations|
 |June 30, 2026  | Deadline for submission of vendor presentations  |
 |July 15, 2026  | Notification of acceptance for industrial user presentations  |
 |July 31, 2026   | Deadline for early registration|
-|August 1, 2026| Submission of final papers, presentations, and one-page abstracts|
+|~~August 1~~ **August 16**, 2026| Submission of final papers, presentations, and one-page abstracts|
 |September 21-22, 2026| Asian Modelica & FMI Conference 2026 |
+## Proceedings
+The conference proceedings are available [here](https://ecp.ep.liu.se/index.php/modelica/issue/view/116)
+## Preliminary Program
+
+You are welcome to study the [Preliminary Program of the Asian Modelica Conference 2026](prelprogram) for your conference planning. 
+
+## Conference App
+
+**[Open the Conference App →](https://modelica.simtek.cc/amfc2026/schedule/)**
+
+- View the full conference program, sessions, speakers, and papers.
+
+ - *Please note: The app is expected to stay online for an extended period, but availability cannot be guaranteed indefinitely.*  
+
+## Our Sponsors
+
+
+<!--
+### Platinum
+
+{{<rawhtml>}}
+<div class="row row-cols-2 row-cols-md-4 g-4">
+
+  <div class="col">
+    <a href="https://www.ltx.de/english.html" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 3rem">
+        <img src="images/LTX.svg" alt="LTX"/>
+      </div>
+    </a>
+  </div>
+
+</div>
+{{</rawhtml>}}
+-->
+
+### Gold
+
+{{<rawhtml>}}
+<div class="row row-cols-2 row-cols-md-4 g-4">
+
+  <div class="col">
+    <a href="https://xrg-simulation.de/en" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 3rem">
+        <img src="images/XRG_Logo2015_4c.svg" alt="XRG"/>
+      </div>
+    </a>
+  </div>
+  
+</div>
+{{</rawhtml>}}
+
+### Silver
+
+{{<rawhtml>}}
+<div class="row row-cols-2 row-cols-md-4 g-4">
+
+  <div class="col">
+    <a href="https://www.tlk-thermo.com/en/" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/TLK-Thermo_Logo.svg" alt="TLK Thermo"/>
+      </div>
+    </a>
+  </div>
+
+  <div class="col">
+    <a href="https://www.catarc-adc.com/zyyw/gyrj" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/CATARC.png" alt="CATARC"/>
+      </div>
+    </a>
+  </div>
+
+ <div class="col">
+    <a href="https://www.toshiba.com.cn/" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/Toshiba.png" alt="Toshiba"/>
+      </div>
+    </a>
+  </div>
+
+ <div class="col">
+    <a href="https://www.3ds.com/products/catia/dymola" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/3DS.png" alt="DS"/>
+      </div>
+    </a>
+  </div>
+  
+</div>
+
+{{</rawhtml>}}
+
+
+
+
+### Bronze
+
+{{<rawhtml>}}
+<div class="row row-cols-2 row-cols-md-4 g-4">
+
+  <div class="col">
+    <a href="https://www.maplesoft.com.cn/products/maplesim/index.shtml" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+            <img src="images/Maplesoft.png" alt="Maplesoft"/>
+      </div>
+    </a>
+  </div>
+  
+  <div class="col">
+    <a href="https://www.hagongxinou.com" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/XinOu.png" alt="XinOu Mechanics"/>
+      </div>
+    </a>
+  </div>
+  
+  <div class="col">
+    <a href="https://www.dspace.com/en/pub/home.cfm" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/dSPACE.jpg" alt="dSPACE"/>
+      </div>
+    </a>
+  </div>
+
+  <div class="col">
+    <a href="https://www.tongyuan.cc/" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/Tongyuan1.jpg" alt="Suzhou Tongyuan"/>
+      </div>
+    </a>      
+  </div>
+
+  <div class="col">
+    <a href="https://www.yisuworld.com/" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/Yisu.png" alt="Yisu Info Tech"/>
+      </div>
+    </a>      
+  </div>
+
+  <div class="col">
+    <a href="https://www.avic-digital.com" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/JinHang.png" alt="JinHang"/>
+      </div>
+    </a>      
+  </div>
+  
+</div>
+
+{{</rawhtml>}}
+
+
+To become a sponsor of the Asian Modelica & FMI Conference 2026, please contact the conference organizers for more information.
+
+
+{{< toc >}}
 
 
 ## Call for Papers
@@ -80,8 +236,11 @@ In line with conference tradition, the proceedings will be published by [Linköp
 Recommended authors are required to revise and restructure their manuscripts to comply with IJMSSC’s specific formatting guidelines and complete the journal’s subsequent peer review process. All associated publication costs shall be borne by the authors.
 
 For industrial participants, in addition to submitting scientific papers, you may opt to present an industrial case study/presentation. For this category, only an abstract is required, with submissions due by June 30, 2026. Please note that these industrial presentations will not be included in the conference proceedings nor considered for the IJMSSC Special Issue.
-
-You can also [download the Call for papers](CfP_Asian_2026.pdf) and post it in your organization. The submission of your paper will be handled through the EasyChair Conference Management System. Paper submission is open on [EasyChair](https://easychair.org/conferences/?conf=amfc2026) 
+<!--
+You can also download the [Call for papers](CFP-Asian_2026rev1.pdf) and post it in your organization. 
+ -->
+The submission of your paper will be handled through the EasyChair Conference Management System. 
+Paper submission is open on [EasyChair](https://easychair.org/conferences/?conf=amfc2026) 
 
 <!--
  Please see the  [Authors' Guide](#authors-guide) for further information.
@@ -134,10 +293,19 @@ Industrial user presentations are an excellent way to present recent results to 
 Please note that purely tool-related presentations are not permitted for these application-oriented presentations, and should instead be covered by vendor presentations. For more details on vendor presentations, please refer to the [call for sponsors](#call-for-sponsors).
 -->
 
-## Call for Tutorials
+## Tutorials
 
-Before the Modelica Conference, several tutorials will be held on the afternoon of September 20, 2026 at the conference venue. Each tutorial will be a bit under 3 hours and will include a "hands-on experience" session (participants are expected to bring their own laptops; the presenter will provide the necessary tools).
+Before the Modelica Conference, several tutorials will be held on the afternoon of September 20, 2026 at the conference venue. Each tutorial will be a bit under 3 hours and will include a "hands-on experience" session (participants are expected to bring their **own laptops**; the presenter will provide the necessary tools). Participants can choose the tutorial during registration.
 
+1. SMArtInt+ - Hands-on AI: Generation and Integration of Neural Networks and Surrogate Models into Modelica
+2. FMI Beginners’ tutorial - Exporting, Simulating, and Co-Simulating FMUs  
+3. OpenModelica Introduction and Hands-on Practice
+4. Hands-on agentic modeling and best practices, with Wolfram System Modeler
+5. EV thermal management modeling practice with ThermofluidStreams(TFS) Library and YSSIM.YSLAB
+
+Find a more detailes description, in our [Tutorial Booklet](TutorialBookletAMFC2026.pdf).
+   
+<!--
 If you're interested in hosting a tutorial, please send the required information listed below to [modelica26asia@modelica.org ](mailto:modelica26asia@modelica.org). The application deadline is **June 30, 2026**. As only a limited number of tutorials can be held in parallel, we encourage early submission and application.
 
 Please include the following details in your submission:
@@ -151,7 +319,7 @@ Please include the following details in your submission:
 
 Please note that tutorials must involve hands-on activities and cannot be limited to commercial presentations or demonstrations. The acceptance of tutorials will be based on the relevance to Modelica/FMI content and the timing of the application.
 
-<!--
+
 ## Call for Libraries
 
 You are encouraged to submit a free Modelica application library in Modelica source code form. The library should be sent to the program chair ([modelica25@modelica.org ](mailto:modelica25@modelica.org)) and provided under the [3-clause BSD License for the Modelica Association](https://modelica.org/licenses/modelica-3-clause-bsd). Please submit also a corresponding paper to the conference. If the paper gets accepted, you can present your library at the conference. The best two submitted libraries will receive awards of 500 EUR and 250 EUR.
@@ -244,9 +412,9 @@ As in most previous Modelica conferences, the [EasyChair](https://easychair.org/
 Please note, this link only works properly if you 1) Have an account on Easychair and 2) are logged into the account when you click the link. If you don't already have an easychair account, you first have to create one [here](https://easychair.org/account2/create).
 Make sure that you use an email address for registering that remains valid until the conference. Please choose wether your submission is going to be a full, peer-reviewed paper, or an industrial user presentation.
 Industrial user presentations require only an abstract and a presentation, and will be reviewed by the conference board.
-Authors of accepted papers and user presentations will have to submit a **signed Copyright License** [(Word document)](CopyrightLicense2025.docx) or [(PDF)](CopyrightLicense2025.pdf) to EasyChair.
+Authors of accepted papers and user presentations will have to submit a **signed Copyright License** [(Word document)](CopyrightLicenseAsian2026.docx) or [(PDF)](CopyrightLicenseAsian2026.pdf) to EasyChair.
 
-### Preparation of full papers and Extended Abstracts for Industrial User Presentations
+### Preparation of full papers
 
 The template has been updated for the 2021 conference, so do not use older versions of the template. Note that a nearly finished **draft paper** is the expected minimum for the submission deadline, papers with only an abstract, or only promised results, will be rejected. 
 Please use the [LaTeX template](https://github.com/modelica-association/conference-templates/tree/master/LaTeX) for the creation of full papers.
@@ -258,11 +426,14 @@ Please make sure that your submission has been created according to the [Modelic
 
 For the final submission, there will also be the possibility to submit Modelica example model files that correspond to your publication. These files will then be attached to your paper in the Modelica Association copy of the proceedings (but not the LiU e-press copy to which  the DOI points).
 
-To announce your presentation, we encourage all presenters to post on social media with a nice picture. You may use [this template](images/SpeakerSocialMediaTemplate.pptx).
+To announce your presentation, we encourage all presenters to post on social media with a nice picture. You may use [this template](SpeakerSocialMediaTemplate.pptx).
 
-### Preparation of Industrial User Presentations. 
+### Preparation of Industrial User Presentations and corresponding One-Pagers. 
 
-There are no specific templates for industrial user presentations. The presentations follow the same guidelines as for full papers.
+There are no specific templates for industrial user presentations itself. The presentations follow the same guidelines as for full papers.
+
+To inform all participants about your presentation, a one page abstract of your presentation shall be included in the program. To enable a uniform look, please follow [this example format](https://github.com/dzimmer/conference-templates/blob/master/LaTeX/example-user-presentation.pdf). The Word or Latex Template files are found in the [corresponding repository](https://github.com/dzimmer/conference-templates).
+
 
 ### Technical equipment for presentations
 
@@ -307,24 +478,8 @@ Detailed formatting instructions are included in the [paper templates](https://g
 
 ## Keynotes 
 
-### Modelica and the Future of Model Based Design - From Foundations to Agentic AI Workflows
 
-{{<rawhtml>}}
-<img src="images/HildingElmqvist.jpg" alt="Hilding Elmqvist" style="margin-left: 0; max-width: 150px"/>
-{{</rawhtml>}}
 
-**Dr Hilding Elmqvist,** Mogram AB, Lund, Sweden
-<!--
-[{{<i class="fa-solid fa-file-arrow-down me-1">}} Presentation](Siddhartha_Mishra.pdf)
--->
-
-Since its conception in 1996, Modelica has evolved into a global standard for multi-domain, equation-based modeling and simulation. Its foundation rests on key principles—acausal declarative modeling, symbolic manipulation, and object-oriented reuse—that enable engineers and scientists to describe complex physical systems in a unified form. Over the years, these principles have fostered a rich ecosystem of tools, open and proprietary model libraries, and industrial cooperation.
-The Modelica community now enters an exciting new era shaped by web and cloud technologies and intelligent automation. Browser-based simulation environments provide instant access to modeling, execution, and visualization—removing installation barriers and opening new opportunities in education, research, and rapid prototyping. Emerging modeling challenges, including the modelling, simulation and control of humanoid and quadruped robots operating in complex and dynamic environments, push the boundaries of what multi-domain modeling must represent. 
-The convergence of Modelica-based simulation servers with agentic AI creates a powerful paradigm: AI-driven simulations in the loop. Intelligent agents can autonomously generate models, simulate, test, and refine designs from simulated results. 
-This keynote will reflect on Modelica’s evolution and principles, highlight ongoing innovations, and explore how web-enabled simulation and AI-assisted modeling and design exploration are transforming model-based design.
-
-**Biography**
-Elmqvist initiated the international standardization effort to design the next generation object-oriented language for physical modelling, Modelica in 1996. Elmqvist’s Ph.D. thesis from 1978 from the Department of Automatic Control, Lund Institute of Technology, Lund, Sweden contains the design of a novel object-oriented and equation- based modelling language, Dymola, and algorithms for symbolic model manipulation. Elmqvist founded Dynasim AB in 1992, which was acquired by Dassault Systèmes in 2006 and is a cofounder of Modelon AB. 
 
 ### 15 Years Functional Mock-up Interface – a Journey from FMI 1.0 to 3.0 and the Road Ahead
 
@@ -369,6 +524,35 @@ The Xu's Modeling Method, originating from foundational research for the HyPneu 
 The method enables model construction directly from hydraulic schematics by applying Kirchhoff's law at junctions, reducing all components to two fundamental sub-models: hydraulic resistance (throttle) and hydraulic capacitance (cylinder). This yields an implicit state equation (a DAE). The Xu's Algorithm solves this via a unified dynamic-static simulation approach, using the Newton-Raphson method iteratively to compute static states and dynamic derivatives over time steps.
 In the Digital Twin era, the method finds new relevance. Its implicit state equation serves as a potential mechanism model for digital twins, contingent on solving the inverse problem—a current research focus that may incorporate Artificial Intelligence. Additionally, the method offers a theoretical basis for creating "Hydraulic Intelligent Components," guiding the design of simpler, more efficient constructions from first principles. This positions it as an advancement over the classic Hydraulic Resistance Systematic Theory.
 Practically, the method is being applied to develop dedicated simulation and digital twin software for a hydraulic robot system manufactured in Shenzhen, demonstrating its ongoing industrial applicability.
+
+### The Rise of Computer Intelligence and what it means for System Simulation
+
+
+{{<rawhtml>}}
+<img src="images/DirkZimmer.jpeg" alt="Dirk Zimmer" style="margin-left: 0; max-width: 150px"/>
+{{</rawhtml>}}
+
+**Dr Dirk Zimmer** DLR, Institute of Robotics and Mechatronics, Oberpfaffenhofen, Germany
+<!--
+[{{<i class="fa-solid fa-file-arrow-down me-1">}} Presentation](Siddhartha_Mishra.pdf)
+-->
+
+We are undergoing a transition period where computer intelligence is rising to dominance. It will become widely available to everyone at an unprecedented level of intelligence and also at low cost. Such transition periods are often highly chaotic and short-term predictions may hence be rather inaccurate. Based on first principles, however, we can predict what ultimately will prevail after the transition has taken place. This keynote shall provide such an analysis to answer the most relevant questions from the perspective of system simulation: Will the use of simulation rise or fall? Will there be a need for system simulation? What will be the use of Modelica in the future? Will mathematical modeling still be a thing for humans and for computers? The keynote will also explain why it uses the term computer intelligence rather than artificial intelligence. 
+
+### Reflections on AI Safety and R&D Tools for Intelligent Vehicles
+
+
+{{<rawhtml>}}
+<img src="images/YangShiChun.jpg" alt="Shichun Yang" style="margin-left: 0; max-width: 150px"/>
+{{</rawhtml>}}
+
+**Prof. Shichun Yang** Professor and Secretary of the Party Committee of the School of Transportation Science and Engineering, Beihang University, China
+<!--
+[{{<i class="fa-solid fa-file-arrow-down me-1">}} Presentation](Siddhartha_Mishra.pdf)
+-->
+
+The report focuses on AI safety and R&D toolchains for intelligent vehicles. Drawing on the team’s extensive research in the system safety of connected and autonomous vehicles (CAVs) and autonomous driving control, it analyzes failure risks in AI perception and decision-making algorithms, as well as functional safety and data security challenges. It further elaborates on a comprehensive safety protection framework tailored for full-scenario autonomous driving. Addressing key industry pain points, the report introduces an end-to-end R&D toolchain for intelligent driving, covering simulation testing and electronic control development platforms, while demonstrating their practical applications in algorithm verification and safety assessment. Finally, by integrating theoretical insights with engineering practice, it explores iterative pathways for advancing AI safety technologies and outlines future directions for domestically developed tools, offering actionable strategies to drive technological upgrades and real-world deployment across the industry. 
+
 
 <!--
 ## Panel Discussion
@@ -425,37 +609,58 @@ We are looking forward to a lively and informative discussion with our panelists
 The conference will take place in the main building of the [Hangzhou Campus, Beihang University](https://zfaien.buaa.edu.cn/Campus/Campus_Map.htm)
 - 166 Shuanghongqiao ST, Pingyao, Yuhang District, Hangzhou, China
 
-The venue offers space for 3 parallel technical tracks and also a plenary hall for the shared sessions.
+The venue offers space for 4 parallel technical tracks and also a plenary hall for the shared sessions.
 
 The program will be scheduled so that both Modelica and FMI interested have a full program to enjoy. Switching between sessions is not only possible but also encouraged.
 
 
-## Travel and Accommodation
+## Accommodation
 
 We recommend to book your room in the [Wyndham Garden Hotel Hangzhou Yuhang](https://www.wyndhamhotels.com/wyndham-garden/hangzhou-china/wyndham-garden-hangzhou-yuhang/overview)
 
-- 2699 Yuhangtang Rd, Hangzhou, 311100, Zhejiang, China
+- 2699 Yuhangtang Rd, Hangzhou, 311100, Zhejiang, China (Tel: +86 571 8833 5888)
 
-A welcome reception will be provided on the evening of September 20 and the conference banquet in the evening of September 21 will take place in this hotel. We also aim to provide a shuttle service to the conference venue. For international participants, there is no need to book or pay for rooms online. If you select the option "Need hotel reservation by organizer" in registration, the local organizing committee will arrange your accommodation in advance. You will only be required to settle the payment on-site upon check-in.
+A welcome reception will be held on the evening of September 20. The conference banquet will follow on September 21 at the hotel. Shuttle service from the main hotel to the venue will be provided.
 
+**Accommodation Notes**:
+
+International Participants:​ Please select "YES"​ for "Do you need accommodation?" during registration. The local organizing committee will assist in reserving your room in advance including check-in and check-out dates confirmation by email after your registration. Payment is to be settled in person upon check-in.The hotel **does not accept the booking via website or international call**.
+
+Domestic Participants:​ We strongly recommend booking directly via the hotel website or by calling +86 571 8833 5888 to secure your preferred rate and room type.
+
+Besides the main hotel of Wyndham Garden Hotel Hangzhou Yuhang, there are many other hotels near Hangzhou West Railway Station and in the downtown of Hangzhou.
+
+## Travel
 Transportation directly to Hangzhou:
 - Flight: Hangzhou Xiaoshan International Airport (HGH), 57 Km
 - Train: Hangzhou West Railway Station, 4.4Km
 
 Most common International Travel:
 - Nearest large Airport for many international guests is Shanghai Pudong International Airport (PVG). 
-- From there, a transfer train will bring you to Shanghai Hongqiao International Airport (SHA). Travel time (est. 30min, not including time at the airport)
+- From there, a transfer train will bring you to Shanghai Hongqiao International Airport (SHA). Travel time (est. 40min, not including time at the airport)
 - From (SHA) a high-speed train will bring you to Hangzhou West Railway Station (Travel time est. 80min)
 
-Further travel advice for international guests will follow soon.
+The main hotel is near Hangzhou West Railway Station. The most convenient public transportation from downtown Hangzhou to Hangzhou West Railway Station is the metro/subway, as the station is directly served by Metro Lines 3 and 19.
 
+1.  Metro
+- Line 3: Runs northeast-southwest through the city, passing through areas like Dingqiao, Daguan, Chaowang Road, Huanglong Sports Center, and Xixi Wetland South
+- Line 19 (Airport Express): The fastest option, connecting Hangzhou East Railway Station, Hangzhou West Railway Station, and Xiaoshan International Airport
+- From Hangzhou East Station to West Station: approximately 25-30 minutes
+- From Xiaoshan Airport to West Station: approximately 50 minutes
+2.  Bus
+- Multiple bus routes serve the station, including Routes 382, 467, and 592
+- Suitable for areas not directly covered by the metro, but generally slower than the subway
+3.  Taxi/Ride-hailing
+- From the city center (e.g., Wulin Square): approximately 30-40 minutes, costing around ¥40-60 depending on traffic conditions
 
-## Hangzhou Attractions
+## Technical Tour
+Following the conclusion of the conference on the afternoon of September 22, the local organizer will host a technical site visit to [DEEP Robotics](https://www.deeprobotics.cn/en), a global leader in quadruped robotics and a pioneer in embodied AI innovation and real-world deployment. Details on how to register for this technical tour will be added to the registration platform shortly.
+<!--
 As a renowned historical and cultural city with a history spanning over 2,000 years, Hangzhou boasts abundant [historical heritages and profound cultural traditions](https://www.chinahighlights.com/hangzhou/attraction/). We hope this site helps you arrange your trip for the conference. Additionally, there are several technical events following the conference that are worth visiting.
 
 - The [5th Global Digital Trade Expo](https://www.gdte.org.cn/En/) (GDTE)	, September 23-27, 2026 at Hangzhou Grand Convention and Exhibition Center,	Co-hosted by Zhejiang Provincial Government and Ministry of Commerce; China's only national-level, global professional exhibition themed on digital trade. Expected 1,546+ exhibitors, 200,000+ visitors, 155,000 sqm exhibition space, with 100+ world premieres and new product launches. [EXPO Headline](https://www.gdte.org.cn/En/content/content_9206914.html).
 - The [2nd ISSE International Smart Space Exhibition](https://www.isse-expo.com),	September 23-27, 2026	at Hangzhou Grand Convention and Exhibition Center,	co-hosted by Messe Frankfurt (HK) Ltd and Hangzhou Convention & Exhibition Group; held concurrently with GDTE, focusing on smart space technology and urban governance solutions.
-
+-->
 
 ## Registration
 
@@ -464,7 +669,7 @@ As a renowned historical and cultural city with a history spanning over 2,000 ye
 | Registration                 | Valid        | incl. Dinner | Early-Price | Price   |
 |------------------------------|--------------|:------------:|------------:|--------:|
 | Standard                     | Mon-Tue      | yes          | 1875 CNY    | 2500 CNY|
-| Student                      | Mon-Tue      | yes          |  750 CNY    |  750 CNY|
+| Student                      | Mon-Tue      | yes          |  750 CNY    |  1000 CNY|
 | Conference Dinner            | Dinner       | yes          |  225 CNY    |  300 CNY|
 
 <!--
@@ -524,7 +729,8 @@ For general questions, please contact [modelica26asia@modelica.org](mailto:model
       </div>
     </a>
   </div>
-
+  
+<!--
     <div class="col">
     <a href="https://www.sae-china.org/branch/383" target="_blank" style="pointer-events: auto;">
       <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
@@ -532,125 +738,11 @@ For general questions, please contact [modelica26asia@modelica.org](mailto:model
       </div>
     </a>
   </div>
-
-</div>
-
-{{</rawhtml>}}
-
-
-## Sponsors
-
-Become a sponsor of the Asian Modelica & FMI Conference 2026! Please contact the conference organizers for more information.
-
-<!--
-### Platinum
-
-{{<rawhtml>}}
-<div class="row row-cols-2 row-cols-md-4 g-4">
-
-  <div class="col">
-    <a href="https://www.ltx.de/english.html" target="_blank" style="pointer-events: auto;">
-      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 3rem">
-        <img src="images/LTX.svg" alt="LTX"/>
-      </div>
-    </a>
-  </div>
-
-</div>
-{{</rawhtml>}}
 -->
-
-### Gold
-
-{{<rawhtml>}}
-<div class="row row-cols-2 row-cols-md-4 g-4">
-
-  <div class="col">
-    <a href="https://xrg-simulation.de/en" target="_blank" style="pointer-events: auto;">
-      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 3rem">
-        <img src="images/XRG_Logo2015_4c.svg" alt="XRG"/>
-      </div>
-    </a>
-  </div>
-  
-</div>
-{{</rawhtml>}}
-
-### Silver
-
-{{<rawhtml>}}
-<div class="row row-cols-2 row-cols-md-4 g-4">
-
-  <div class="col">
-    <a href="https://www.tlk-thermo.com/en/" target="_blank" style="pointer-events: auto;">
-      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
-        <img src="images/TLK-Thermo_Logo.svg" alt="TLK Thermo"/>
-      </div>
-    </a>
-  </div>
-
-  <div class="col">
-    <a href="https://www.catarc-adc.com/zyyw/gyrj" target="_blank" style="pointer-events: auto;">
-      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
-        <img src="images/CATARC.png" alt="CATARC"/>
-      </div>
-    </a>
-  </div>
-  
 </div>
 
 {{</rawhtml>}}
 
-<!--
-### Bronze
-
-{{<rawhtml>}}
-<div class="row row-cols-2 row-cols-md-4 g-4">
-
-  <div class="col">
-    <a href="https://juliahub.com" target="_blank" style="pointer-events: auto;">
-      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
-            <img src="images/JuliaHub.svg" alt="JuliaHub"/>
-      </div>
-    </a>
-  </div>
-
-  <div class="col">
-    <a href="https://www.wolfram.com/index.en.html?source=footer" target="_blank" style="pointer-events: auto;">
-      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
-        <img src="images/WolframResearch.svg" alt="Wolfram Research"/>
-      </div>
-    </a>
-  </div>
-
-  <div class="col">
-    <a href="https://openmodelica.org" target="_blank" style="pointer-events: auto;">
-      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
-        <img src="images/OMlogo.svg" alt="Open Modelica"/>
-      </div>
-    </a>
-  </div>
-
-  <div class="col">
-    <a href="https://www.asam.net/" target="_blank" style="pointer-events: auto;">
-      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
-        <img src="images/asam-logo.svg" alt="ASAM eV"/>
-      </div>
-    </a>      
-  </div>
-
-  <div class="col">
-    <a href="https://www.claytex.com/" target="_blank" style="pointer-events: auto;">
-      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
-        <img src="images/Claytex-logo-RGB-blue-pos.svg" alt="CLAYTEX Services Ltd"/>
-      </div>
-    </a>      
-  </div>
-
-</div>
-
-{{</rawhtml>}}
--->
 
 ## Conference Board
 
@@ -674,9 +766,4 @@ Become a sponsor of the Asian Modelica & FMI Conference 2026! Please contact the
 - **Dr. Daeoh Kang**, iVH, Korea
 - **Prof. Tielong Shen**, Dalian Univ. of Technology & Emeritus Professor (Sophia Univ.)
   
-<!--
-- Dr. Aiguo Xu, Nanjing Yuansi SimTek., Co., Ltd. China
-- Dr. Fanli Zhou, Suzhou Tongyuan Software & Control Technology Co., Ltd. China
-- Mr. Shaoqing He, CATARC/Data
-- Prof. Yusheng Liu, Hope System Technology
--->
+
